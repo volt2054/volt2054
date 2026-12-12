@@ -6,9 +6,9 @@ I'm a Computer Science MSci student at the University of Nottingham, currently o
 
 ### Sub Vid · In-browser transcription and subtitles
 
-I built a TypeScript app that turns audio and video into editable English or Mandarin subtitles. Whisper runs in a Web Worker to keep inference off the UI thread, and recordings stay on the device. You can edit cue timings, translate subtitles between English and Chinese, and export SRT or WebVTT.
+I built a TypeScript app that turns audio and video into editable English or Mandarin subtitles. Whisper runs in a Web Worker to keep inference off the UI thread, and recordings stay on the device. You can edit cue timings, translate subtitles between English and Chinese, and export SRT or WebVTT. I also built a native macOS SwiftUI companion using Apple's on-device SpeechAnalyzer and FoundationModels for Apple Silicon.
 
-[Try Sub Vid](https://sub-vid.pages.dev/) · [Source code](https://github.com/volt2054/sub-vid)
+[Try Sub Vid](https://sub-vid.pages.dev/) · [Source code](https://github.com/volt2054/sub-vid) · [macOS companion](https://github.com/volt2054/sub-vid-mac)
 
 ### SmartTravel · Personalised travel recommendations
 
